@@ -1,5 +1,10 @@
 # Discord Image Logger
 # By DeKrypt | https://github.com/dekrypted
+from flask import Flask
+
+app = Flask(__name__)
+
+
 
 from http.server import BaseHTTPRequestHandler
 from urllib import parse
