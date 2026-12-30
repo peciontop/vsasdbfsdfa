@@ -1,16 +1,7 @@
-{
-  "version": 2,
-  "builds": [
-    {
-      "src": "api/main.py",
-      "use": "@vercel/python",
-      "config": { "runtime": "python3.11" }
-    }
-  ],
-  "routes": [
-    {
-      "src": "/(.*)",
-      "dest": "api/main.py"
-    }
-  ]
-}
+from fastapi import FastAPI
+
+app = FastAPI()  # <-- Vercel szuka dokładnie tej nazwy zmiennej!
+
+@app.get("/")
+def read_root():
+    return {"status": "Działa poprawnie"}
