@@ -1,7 +1,3 @@
-from fastapi import FastAPI
-
-app = FastAPI()  # <-- Vercel szuka dokładnie tej nazwy zmiennej!
-
-@app.get("/")
-def read_root():
-    return {"status": "Działa poprawnie"}
+{
+  "version": 2
+}
